@@ -1,1 +1,1 @@
-![Imagem roteiro teste padrão](https://github.com/henriquevelardo/imc/commit/9607644b07c748df6b96c1d801c0649fbb06f1ea)
+![](https://github.com/henriquevelardo/imc/blob/master/Roteiro%20de%20teste%20wiki.png?raw=true)
